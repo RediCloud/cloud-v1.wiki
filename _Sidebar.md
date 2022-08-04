@@ -4,7 +4,7 @@
   * [Installation](Installation)
 * [Commands](Commands)
 * Cluster
-  * [File Node](File Node]
+  * [File Node](File Node)
 * For Developers
   * [API](API)
   * [Snaptshot-builds](Snaptshot-builds)
