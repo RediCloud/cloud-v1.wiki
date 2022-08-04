@@ -4,7 +4,7 @@ Make sure you meet the min [requirements](https://github.com/RediCloud/cloud/wik
 
 ## Steps
 
-1. Download latest build [[DOWNLOAD](http://jenkins.suqatri.net:8443/job/redi-cloud/job/main/lastSuccessfulBuild/)]
+1. Download latest build [[Download](http://jenkins.suqatri.net:8443/job/redi-cloud/job/main/lastSuccessfulBuild/)]
 2. Unzip inside your cloud folder
 3. Start-File:
    - Linux: start.sh
