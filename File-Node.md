@@ -1,0 +1,1 @@
+The file node should be the node where you edit your templates.
