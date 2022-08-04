@@ -70,11 +70,3 @@ Please note that this project is still work in progress and not stable yet
 - offline/online player support at the same time ❌
 - player api bridge (actionbar, messages, service connect, kick, title, tablist) ✅
   <br>
-
-### Requirements
-
-- Java 8+ Runtime Environment
-- min. 256MB Java Virtual Machine Heap size
-- min. 1GB RAM
-- min. 2 vCores
-  <br>
