@@ -1,0 +1,1 @@
+1. Download latest build [[DOWNLOAD](http://jenkins.suqatri.net:8443/job/redi-cloud/job/main/lastSuccessfulBuild/)]
