@@ -8,6 +8,7 @@
   * [Support](https://discord.gg/invite/g2HV52VV4G)
 * [Commands](commands)
 * Cluster
+  * [Smart clustering](smart_clustering)
   * [File Node](file_node)
 * For Developers
   * [API](api)
