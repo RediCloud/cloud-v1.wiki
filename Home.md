@@ -1,9 +1,3 @@
-## RediCloud RediCloud
-
-A redis based cluster cloud system for
-minecraft.
-<br>
-
 ### What is RediCloud?
 
 - RediCloud is a cluster cloud system for minecraft which is based on [redis](https://redis.io). The best thing is there
