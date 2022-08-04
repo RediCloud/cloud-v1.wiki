@@ -1,0 +1,1 @@
+Latest dev snapshot [[Download](http://jenkins.suqatri.net:8443/job/redi-cloud/job/dev/lastSuccessfulBuild/artifact/)]
