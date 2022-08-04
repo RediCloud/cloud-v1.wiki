@@ -10,6 +10,7 @@
 * Cluster
   * [Smart clustering](smart_clustering)
   * [File Node](file_node)
+* [Advanced](advanced)
 * For Developers
   * [API](api)
   * [Snaptshot-builds](snaptshot-builds)
