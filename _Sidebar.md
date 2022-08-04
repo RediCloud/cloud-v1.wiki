@@ -4,4 +4,4 @@
   * [Installation](Installation)
 * For Developers
   * [API](API)
-  * [Snaptshot-builds]
+  * [Snaptshot-builds](Snaptshot-builds)
