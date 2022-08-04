@@ -6,7 +6,7 @@ It is also possible to start external proxy services. These services are therefo
 ## How to connect a external proxy?
 
 1. Load the default proxy plugin from ```your/cloud/path/storage/redicloud-(proxy type).jar``` in your proxy plugin folder.
-2. Starte den proxy mit folgenden argumenten:
+2. Start the proxy with the following arguments:
   - ```--redicloud_files_redis_config=<your_redis_file_path>``` (e.x. the ```your/cloud/path/storage/redis.json``` file)
   - ```--redicloud_external=true```
   - ```--redicloud_group_id=<group_unique_id>```
