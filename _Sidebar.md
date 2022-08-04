@@ -1,10 +1,10 @@
-* [Home](Home)
+* [Home](home)
 * Setup
-  * [Requirements](Requirements)
-  * [Installation](Installation)
-* [Commands](Commands)
+  * [Requirements](requirements)
+  * [Installation](installation)
+* [Commands](commands)
 * Cluster
-  * [File Node](File_Node)
+  * [File Node](file_node)
 * For Developers
-  * [API](API)
-  * [Snaptshot-builds](Snaptshot-builds)
+  * [API](api)
+  * [Snaptshot-builds](snaptshot-builds)
