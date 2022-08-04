@@ -1,4 +1,4 @@
-## Warning
+## Requirements
 
 Make sure you meet the min [requirements](https://github.com/RediCloud/cloud/wiki/Requirements).
 
