@@ -11,7 +11,7 @@
   * [Smart clustering](smart_clustering)
   * [File Node](file_node)
 * Advanced
-  * [External Proxy]
+  * [External Proxy](external_proxy)
 * For Developers
   * [API](api)
   * [Snaptshot-builds](snaptshot-builds)
