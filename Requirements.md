@@ -2,3 +2,4 @@
 - min. 256MB Java Virtual Machine Heap size
 - min. 1GB RAM
 - min. 2 vCores
+- a redis server
