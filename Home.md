@@ -65,4 +65,5 @@ Please note that this project is still work in progress and not stable yet
 - player api bridge (actionbar, messages, service connect, kick, title, tablist) ✅
 - toggle maintenance for groups/services✅
 - multi proxy (with player count sync)✅
+- limbo fallbacks🚧
   <br>
