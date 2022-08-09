@@ -61,9 +61,9 @@ Please note that this project is still work in progress and not stable yet
 - modify programm arguments and jvm flags for each group ✅
 - external proxy services (start external proxy services and connect cloud services to them) ✅
 - easy dev plugin test (create external service, that you can start for e.g via your IDE. The services will connect without a node to the cloud cluster) 🚧
-- offline/online player support at the same time ❌
+- offline/online player support at the same time🚧
 - player api bridge (actionbar, messages, service connect, kick, title, tablist) ✅
 - toggle maintenance for groups/services✅
 - multi proxy (with player count sync)✅
-- limbo fallbacks🚧
+- limbo fallbacks✅
   <br>
