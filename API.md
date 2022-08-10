@@ -21,17 +21,17 @@ gradlew.bat
 ## Repository
 ```
 maven {
-    url = "http://repo.suqatri.net:8081/repository/maven-snapshots/"
+    url = "https://repo.redicloud.dev/repository/maven-snapshots/"
     allowInsecureProtocol = true
 }
 
 maven {
-    url = "http://repo.suqatri.net:8081/repository/maven-releases/"
+    url = "https://repo.redicloud.dev/repository/maven-releases/"
     allowInsecureProtocol = true
 }
 ```
 
 ## Dependencies
 ```
-implementation('net.suqatri.redicloud.api:api:VERSION')
+implementation('dev.redicloud.api:api:VERSION')
 ```
