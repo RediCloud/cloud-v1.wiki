@@ -66,4 +66,5 @@ Please note that this project is still work in progress and not stable yet
 - toggle maintenance for groups/services✅
 - multi proxy (with player count sync)✅
 - limbo fallbacks✅
+- only proxy join (but please use your firewall: [guide](https://www.spigotmc.org/wiki/firewall-guide/))🚧
   <br>
